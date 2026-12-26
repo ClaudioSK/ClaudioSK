@@ -55,12 +55,6 @@ Ingeniero en Informática con Diplomado en Python y Ciencia de Datos. Desde 2014
 
 ---
 
-### 📊 Estadísticas de GitHub
-![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=ClaudioSK&show_icons=true&theme=radical)
-![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=ClaudioSK&layout=compact&theme=radical)
-
----
-
 ### 🌱 Actualmente estoy aprendiendo
 - 🏗️ **Ingeniería de datos**: pipelines, modelado y nube, preparando una certificación.
 - 📊 **Inteligencia de negocio**: para estructurar dashboards y análisis.
